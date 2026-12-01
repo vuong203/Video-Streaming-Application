@@ -66,9 +66,9 @@ stateDiagram-v2
 
 ### Requirements
 
-- Python 3.8+
+- Python 3.11+ (required by Pillow 13)
 - Tkinter (bundled with Python on Windows/macOS; on Debian/Ubuntu: `sudo apt install python3-tk`)
-- Pillow
+- Pillow 13 or later (`pip install -r requirements.txt`)
 
 ```bash
 git clone https://github.com/vuong203/Video-Streaming-Application.git
